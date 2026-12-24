@@ -426,6 +426,8 @@ together.
 `npm test`, `npm run typecheck` and `npm run build` all run in CI on every
 push. Anything touching the CSV, filenames, money or the engines needs a test.
 
+Made by [Lambros Stravelakis](https://stravelakis.com/). Tool page: [Image Forge](https://stravelakis.com/project/image-forge/).
+
 ---
 
 <div align="center">
